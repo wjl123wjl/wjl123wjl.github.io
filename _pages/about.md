@@ -19,6 +19,13 @@ Publications
 ### Conferences 
 ------------------
 
+![CCF A](https://img.shields.io/badge/CCF%20Rank-A-red) [**CrawlerAgent: Semantic-Aware State-Space Exploration for Security-Oriented Web Crawling**]() 
+
+Shuqiao Zhang, Yan Zhong, Ming Yuan, Hao Zhou, **Jialai Wang**, Long Wang, Byungchul Tak, Chao Zhang
+
+To appear in the 32nd USENIX Security Symposium (__USENIX Security’27__), Denver, CO, USA, AUGUST 11–13 2027 
+
+
 ![CCF A](https://img.shields.io/badge/CCF%20Rank-A-red) [**Are Reasoning Traces Faithful in LLM-Based Code Vulnerability Detection?**](https://dl.acm.org/doi/abs/10.1145/3832783.3834364) 
 
 **Jialai Wang**, Juncheng Lu, Songtao Yang, Bingyi He, Zeyu Gao, Chao Zhang, Shuai Wang
